@@ -1,0 +1,22 @@
+[project]
+name = "NCSPost_BN"
+version = "0.0.6"
+authors = [
+  { name="Berre Neyrinck", email="Neyrinckberre@hotmail.com" },
+]
+description = "A very simple HTTP Post handler made for inhouse testing at NCS SYSTEMS."
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "requests"
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+[project.urls]
+Homepage = "https://github.com/pypa/sampleproject"
+Issues = "https://github.com/pypa/sampleproject/issues"

@@ -1,0 +1,55 @@
+Metadata-Version: 2.4
+Name: NCSPost_BN
+Version: 0.0.3
+Summary: A very simple HTTP Post handler made for inhouse testing at NCS SYSTEMS.
+Author-email: Berre Neyrinck <Neyrinckberre@hotmail.com>
+License-Expression: MIT
+Project-URL: Homepage, https://github.com/pypa/sampleproject
+Project-URL: Issues, https://github.com/pypa/sampleproject/issues
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: requests
+Dynamic: license-file
+
+# NCS Post
+
+A lightweight Python client for sending POST requests with JSON payloads.
+
+## Installation
+
+```bash
+pip install ncspost-berre-neyrinck
+```
+
+## Usage
+
+```python
+from ncs_post import httpReqObject
+
+client = httpReqObject()
+response = client.post(
+    url="http://your-server:8080/endpoint",
+    JsonFileLocation="/path/to/payload.json"
+)
+```
+
+`post()` returns the response as a parsed JSON object, or `None` if the request fails.
+
+## Parameters
+
+| Parameter | Description |
+|---|---|
+| `url` | The endpoint to POST to |
+| `JsonFileLocation` | Absolute path to a `.json` file to use as the request body |
+
+## Requirements
+
+- Python 3.x
+- `requests`
+
+## License
+
+MIT
